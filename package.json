@@ -1,0 +1,1 @@
+{"description":"One-line excuse for eating the last Christmas cookie, written deterministically to entry.txt.","engines":{"node":">=22"},"name":"last-cookie-20261218","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
